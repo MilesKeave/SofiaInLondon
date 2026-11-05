@@ -10,8 +10,8 @@
     "fit": [],
     "description": "A classic handheld bag pattern suited for beginner makers.",
     "whatsIncluded": [
-      "A Pattern formatted in both A4 & Letter",
-      "And instruction Pamphlet including:",
+      "A Sewing Pattern Formatted In Both A4 & Letter",
+      "An Instruction Pamphlet That Includes:",
       "How to Use This PDF Pattern",
       "Materials Needed",
       "Final Product Images",
@@ -45,8 +45,8 @@
     ],
     "description": "A wearable top pattern for the confident beginner maker.",
     "whatsIncluded": [
-      "A Pattern formatted in both A4 & Letter",
-      "And instruction Pamphlet including:",
+      "A Sewing Pattern Formatted In Both A4 & Letter",
+      "An Instruction Pamphlet That Includes:",
       "How to Use This PDF Pattern",
       "Materials Needed",
       "Final Product Images",
@@ -81,8 +81,8 @@
     ],
     "description": "A relaxed maxi skirt pattern perfect for beginner makers.",
     "whatsIncluded": [
-      "A Pattern formatted in both A4 & Letter",
-      "And instruction Pamphlet including:",
+      "A Sewing Pattern Formatted In Both A4 & Letter",
+      "An Instruction Pamphlet That Includes:",
       "How to Use This PDF Pattern",
       "Materials Needed",
       "Final Product Images",
@@ -99,6 +99,37 @@
       "instruction": "/products/carlisle-skirt/instruction.pdf",
       "patternA4": "/products/carlisle-skirt/pattern-a4.pdf",
       "patternLetter": "/products/carlisle-skirt/pattern-letter.pdf"
+    }
+  },
+  {
+    "id": "agnes-drawstring-pouch",
+    "name": "Agnes Drawstring Pouch",
+    "price": "$12",
+    "priceValue": 12,
+    "hoverImageIndex": 1,
+    "sizes": "One Size",
+    "skillLevel": 2,
+    "skillLevelMax": 5,
+    "fit": [],
+    "description": "A drawstring pouch pattern suited for beginner to intermediate makers.",
+    "whatsIncluded": [
+      "A Sewing Pattern Formatted In Both A4 & Letter",
+      "An Instruction Pamphlet That Includes:",
+      "How to Use This PDF Pattern",
+      "Materials Needed",
+      "Final Product Images",
+      "Size Guide & Pattern Overview",
+      "Illustrated Instructions"
+    ],
+    "media": [
+      { "type": "image", "src": "/products/agnes-drawstring-pouch/image-1.png" },
+      { "type": "image", "src": "/products/agnes-drawstring-pouch/image-2.jpg" }
+    ],
+    "payhipUrl": "https://payhip.com/b/Cq2yI",
+    "downloads": {
+      "instruction": "/products/agnes-drawstring-pouch/instruction.pdf",
+      "patternA4": "/products/agnes-drawstring-pouch/pattern-a4.pdf",
+      "patternLetter": "/products/agnes-drawstring-pouch/pattern-letter.pdf"
     }
   }
 ]
